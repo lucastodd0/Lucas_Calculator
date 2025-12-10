@@ -1,0 +1,25 @@
+<%- include("partials/header") %>
+
+<h2>➗ Division ➗</h2>
+
+<p>Enter two numbers to divide the first by the second:</p>
+
+<form action="/divide" method="POST" style="margin-left: 20px;">
+  <p>
+    <label>Dividend (number to divide):</label><br>
+    <input type="number" name="num1" value="<%= num1 ?? "" %>">
+  </p>
+
+  <p>
+    <label>Divisor (number to divide by):</label><br>
+    <input type="number" name="num2" value="<%= num2 ?? "" %>">
+  </p>
+
+  <button type="submit">Divide</button>
+</form>
+
+<% if (typeof result !== "undefined") { %>
+  <h3 style="margin-left: 20px;">Result: <%= result %></h3>
+<% } %>
+
+<%- include("partials/footer") %>

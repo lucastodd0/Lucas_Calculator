@@ -1,0 +1,25 @@
+<%- include("partials/header") %>
+
+<h2>✖️ Multiplication ✖️</h2>
+
+<p>Enter two numbers to multiply them together:</p>
+
+<form action="/multiply" method="POST" style="margin-left: 20px;">
+  <p>
+    <label>First number:</label><br>
+    <input type="number" name="num1" value="<%= num1 ?? "" %>">
+  </p>
+
+  <p>
+    <label>Second number:</label><br>
+    <input type="number" name="num2" value="<%= num2 ?? "" %>">
+  </p>
+
+  <button type="submit">Multiply</button>
+</form>
+
+<% if (typeof result !== "undefined") { %>
+  <h3 style="margin-left: 20px;">Result: <%= result %></h3>
+<% } %>
+
+<%- include("partials/footer") %>

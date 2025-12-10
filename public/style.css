@@ -1,0 +1,29 @@
+body {
+  text-align: left;
+  font-family: Arial, sans-serif;
+  color: #222;
+  line-height: 1.6;
+}
+
+nav a {
+  margin-right: 15px;
+  color: #0b72b9;
+  font-weight: bold;
+}
+
+nav a.active {
+  text-decoration: underline;
+  color: rgb(90, 30, 100);
+}
+
+footer {
+  color: rgb(60, 60, 60);
+}
+
+header, footer {
+  text-align: center;
+}
+
+a {
+  color: #0b72b9;
+}

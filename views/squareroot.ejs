@@ -1,0 +1,20 @@
+<%- include("partials/header") %>
+
+<h2>✔️ Square Root ✔️</h2>
+
+<p>Enter a number to compute its square root:</p>
+
+<form action="/squareroot" method="POST" style="margin-left: 20px;">
+  <p>
+    <label>Number:</label><br>
+    <input type="number" name="num" value="<%= num ?? "" %>">
+  </p>
+
+  <button type="submit">Calculate</button>
+</form>
+
+<% if (typeof result !== "undefined") { %>
+  <h3 style="margin-left: 20px;">Result: <%= result %></h3>
+<% } %>
+
+<%- include("partials/footer") %>
