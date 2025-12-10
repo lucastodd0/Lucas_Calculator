@@ -11,3 +11,4 @@ Visit https://localhost:3000
 
 # Public URL
 
+https://lucas-calculator.onrender.com
